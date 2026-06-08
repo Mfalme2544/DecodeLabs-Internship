@@ -1,0 +1,6 @@
+Intern_ID,Name,Department,Role,Salary,Joining_Date,Performance_Score,Email
+1,Alice Johnson,Engineering,Developer,60000,2024-01-15,8.5,alice@gmail.com
+2,Bob Smith,Marketing,Marketer,45000,2024-02-10,7.2,bob@yahoo.com
+3,Charlie Brown,Engineering,Designer,50000,2024-03-01,6.8,charlie@gmail.com
+4,Diana Prince,Marketing,Marketer,48000,2024-01-20,9.0,diana@outlook.com
+5,Evan Wright,Engineering,Developer,65000,2024-04-12,7.9,evan@gmail.com
